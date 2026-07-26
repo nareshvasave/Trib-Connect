@@ -1,0 +1,64 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Adivasi Connect API Document",
+    "description": "Production REST API endpoints for Adivasi Connect social platform, community hubs, marketplace, and schemes.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000/api",
+      "description": "Development Server"
+    }
+  ],
+  "paths": {
+    "/posts": {
+      "get": {
+        "summary": "Get home social feed posts",
+        "responses": {
+          "200": {
+            "description": "List of posts with reactions and comments"
+          }
+        }
+      },
+      "post": {
+        "summary": "Publish a new social post",
+        "responses": {
+          "201": {
+            "description": "Post published successfully"
+          }
+        }
+      }
+    },
+    "/reels": {
+      "get": {
+        "summary": "Get short video reels feed",
+        "responses": {
+          "200": {
+            "description": "List of video reels"
+          }
+        }
+      }
+    },
+    "/marketplace": {
+      "get": {
+        "summary": "Get artisan products & organic forest produce",
+        "responses": {
+          "200": {
+            "description": "List of products"
+          }
+        }
+      }
+    },
+    "/schemes": {
+      "get": {
+        "summary": "Get government schemes & scholarships",
+        "responses": {
+          "200": {
+            "description": "List of government schemes"
+          }
+        }
+      }
+    }
+  }
+}
